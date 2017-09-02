@@ -7,3 +7,7 @@ This project contains an editted services template file: Horizon7_service.yml wh
 
 # PowerNSX
 We are working on a PowerCLI/PowerNSX script that parses through the yml file and processes the changes in NSX.
+
+# Input
+Service Installer fling as the PowerNSX script takes the Horizon_Service7.yml file as input. I will try to keep compatibility with the service installer fling as long as posible for those we are familiar with the fling.
+There is a separate page that will describe the input file more
