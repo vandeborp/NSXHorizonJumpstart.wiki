@@ -4,6 +4,11 @@ For using PowerNSX you will need the PowerNSX module. -> Install-Module -Name Po
 
 The script also requires PSYaml module. This module is included and called in the script.  
 
+# Connections
+The script connects via the vCenter and uses SSO credentials.  
+This SSO user must have permissions in vCenter and NSX manager specifically.
+
+# Flow
 Script currently does:  
   - Check for yml file  
   - read contents of yml file  
