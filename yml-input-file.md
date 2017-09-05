@@ -1,6 +1,6 @@
 # YML File Format
 
-To be described here
+See following Wikipedia page for YAML syntax: https://en.wikipedia.org/wiki/YAML  
 
 # HorizonViewServices
 NSX Firewall services. These services are composed of:
