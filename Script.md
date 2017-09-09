@@ -14,5 +14,6 @@ Script currently does:
   - read contents of yml file  
   - Get input user for connecting to vCenter  
   - Connect  
-  - Loop through Firewall services and checks if they exist  
+  - Loop through Firewall services and checks if they exist (Get-NsxService)
   - Log actions (can be turned of in settings part)  
+  - Add services to NSX if they do not exist (New-NsxService)
