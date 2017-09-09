@@ -17,3 +17,7 @@ Script currently does:
   - Loop through Firewall services and checks if they exist (Get-NsxService)
   - Log actions (can be turned of in settings part)  
   - Add services to NSX if they do not exist (New-NsxService)
+  - Loop through ServiceGroups and check if they exist (Get-NSxServiceGroup)  
+  - Add Servicesgroups in NSX when not existing (New-NsxServiceGroup)  
+  - within the servicegroups adds one or more children. (Get-NsxService for id and Get-NsxServiceGroup | Add-NsxServiceGroupMember)  
+  - Empty servicegroups with no children in the yml configuration will throw error
