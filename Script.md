@@ -21,3 +21,13 @@ Script currently does:
   - Add Servicesgroups in NSX when not existing (New-NsxServiceGroup)  
   - within the servicegroups adds one or more children. (Get-NsxService for id and Get-NsxServiceGroup | Add-NsxServiceGroupMember)  
   - Empty servicegroups with no children in the yml configuration will throw error
+  - Loop through SecurityGroups and check if they exist (Get-NsxSecurityGroup)  
+  - Add SecurityGroup in NSX when not existing (New-NsxSecurityGroup)  
+  - Empty FirewallSection in the yml configuration will throw error  
+  - Loop through FirewallSections and check if they exist and have rules (Get-NsxFirewallSection)  
+  - Add FirewallSection in NSX when not existing (New-NsxFirewallSection)  
+  - Checks with that section for FireWall rules and adds these (Get-NsxFirewallSection | New-NsxFireWallRule)  
+
+PowerNSX is essential, therefore please ensure you have the latest version of PowerNSX installed, which can be updated in an administrative PowerShell terminal with the following command (or use -User for installing in the user context):  
+  
+Update-PowerNsx master (tested with master branch of 09/16/2017)  
